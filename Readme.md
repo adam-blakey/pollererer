@@ -6,14 +6,17 @@
 *** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 -->
-[![MIT License][license-shield]][license-url]
+[![GPLv3 License][license-shield]][license-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Twitter][twitter-shield]][twitter-url]
+
+> [!IMPORTANT]
+> **Pollererer is archived and no longer maintained.** It has been replaced by [Readererer](https://github.com/adam-blakey/readererer). See [Moving to Readererer](#moving-to-readererer).
 
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://gitlab.com/adam.blakey/Pollererer">
+  <a href="https://github.com/adam-blakey/pollererer">
     <img src="https://gitlab.com/uploads/-/system/project/avatar/38570009/Screenshot_from_2022-08-13_22-24-50.png" alt="Logo" width="80" height="80">
   </a>
 
@@ -23,9 +26,9 @@
     A simple music rehearsal absence logging system.
     <br />
     <br />
-    <a href="https://gitlab.com/adam.blakey/Pollererer/-/issues">Report Bug</a>
+    <a href="https://github.com/adam-blakey/readererer">Readererer</a>
     ·
-    <a href="https://gitlab.com/adam.blakey/Pollererer/-/issues">Request Feature</a>
+    <a href="https://github.com/adam-blakey/readererer/issues">Report a bug or request a feature in Readererer</a>
   </p>
 </p>
 
@@ -33,6 +36,7 @@
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
+- [Moving to Readererer](#moving-to-readererer)
 - [About The Project](#about-the-project)
 	- [Built With](#built-with)
 - [Documentation](#documentation)
@@ -43,10 +47,18 @@
 - [License](#license)
 - [Contact](#contact)
 
+<!-- MOVING TO READERERER -->
+## Moving to Readererer
+
+1. Back up your database, then update Pollererer to v1.1.0, the final release.
+2. Log in as an admin, open the admin page and click **Export data**. The file holds members' personal details and password hashes, so keep it private.
+3. Set up an empty [Readererer](https://github.com/adam-blakey/readererer) site and upload the file on its **Import from Pollererer** page. Check the preview, then confirm. Members keep their passwords.
+4. Set `"maintenance_mode" => true` in Pollererer's `config.php`. This stops its pages, emails and cron job, and also the export, so do it last.
+
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-[![Pollererer Screenshot][product-screenshot]](https://gitlab.com/adam.blakey/Pollererer/)
+[![Pollererer Screenshot][product-screenshot]](https://github.com/adam-blakey/pollererer/)
 
 This project was created for three main reasons:
 
@@ -138,12 +150,12 @@ Distributed under the GNU GPLv3 License. See `LICENSE` for more information.
 
 Adam Blakey - [@amblakey](https://twitter.com/amblakey)
 
-Project Link: [https://gitlab.com/adam.blakey/Pollererer](https://gitlab.com/adam.blakey/Pollererer)
+Project Link: [https://github.com/adam-blakey/pollererer](https://github.com/adam-blakey/pollererer)
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[license-shield]: https://img.shields.io/gitlab/license/adam.blakey/pollererer?style=flat-square
-[license-url]: https://gitlab.com/adam.blakey/Pollererer/-/blob/master/LICENSE
+[license-shield]: https://img.shields.io/github/license/adam-blakey/pollererer?style=flat-square
+[license-url]: https://github.com/adam-blakey/pollererer/blob/master/LICENSE
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=flat-square&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/adammatthewblakey/
 [twitter-url]: https://twitter.com/amblakey
